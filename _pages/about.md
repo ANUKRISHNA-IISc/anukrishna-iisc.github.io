@@ -5,7 +5,7 @@ permalink: /
 #subtitle: Postdoctoral Researcher, IIT Madras
 
 profile:
-  align: right
+  align: left
   image: profile_pic1.png
   image_circular: false
  
