@@ -4,7 +4,8 @@
 #cv_pdf: /assets/pdf/example_pdf.pdf # path to your CV PDF file
 email: vasanthakuma@alum.iisc.ac.in
 linkedin_username: anu-krishna-v-phd-0621832a
-rss_icon: false # comment this line to hide the RSS icon
+orcid_id: 0000-0001-9222-1537
+#rss_icon: false # comment this line to hide the RSS icon
 scholar_userid: 36uFnEoAAAAJ # your Google Scholar ID
 # wechat_qr: # filename of your wechat qr-code saved as an image (e.g., wechat-qr.png if saved to assets/img/wechat-qr.png)
 # whatsapp_number: # your WhatsApp number (full phone number in international format. Omit any zeroes, brackets, or dashes when adding the phone number in international format.)
