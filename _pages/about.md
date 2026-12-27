@@ -18,6 +18,9 @@ announcements:
   scrollable: true
   limit: 5
 ---
+<style>
+  .news h2, .announcements h2 { text-transform: capitalize; }
+</style>
 
 I am a Postdoctoral Researcher at the Indian Institute of Technology Madras (IIT Madras), working with Prof. Rahul Meshram. I received my Ph.D. from the Indian Institute of Science (IISc), Bangalore in 2025, where I was advised by Prof. Chandramani Singh and worked on delivery strategies for dynamic contents in edge caching systems. Prior to my Ph.D., I completed my M.E. in Telecommunication at IISc Bangalore under Prof. Anurag Kumar, and my B.Tech in Electronics and Communication at Government Engineering College Bartonhill, University of Kerala.
 
