@@ -6,6 +6,10 @@ nav: true
 nav_order: 3
 ---
 
+<style>
+  .post-header .post-title { display: none; }
+</style>
+
 ### Academic Service & Presentations
 
 * **Peer Reviewer:** NeurIPS (2026), AISTATS (2024, 2025, 2026), NCC (2026)
