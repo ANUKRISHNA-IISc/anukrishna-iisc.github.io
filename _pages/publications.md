@@ -7,6 +7,10 @@ nav: true
 nav_order: 2
 ---
 
+<style>
+  .post-header .post-title { display: none; }
+</style>
+
 <!-- _pages/publications.md -->
 <div class="publications">
 
@@ -15,5 +19,8 @@ nav_order: 2
 
 <h2>Conference Proceedings</h2>
 {% bibliography --query @inproceedings %}
+
+<h2>Thesis</h2>
+{% bibliography --query @phdthesis %}
 
 </div>
