@@ -2,7 +2,7 @@
 layout: about
 title: About
 permalink: /
-#subtitle: Postdoctoral Researcher, IIT Madras
+subtitle: Postdoctoral Researcher, IIT Madras
 
 profile:
   align: right
@@ -18,6 +18,7 @@ announcements:
   scrollable: true
   limit: 5
 ---
+
 <style>
   article h2 { text-transform: capitalize; }
 </style>
@@ -27,4 +28,4 @@ I am a Postdoctoral Researcher at the Indian Institute of Technology Madras (IIT
 My research focuses on mathematical optimisation, stochastic modelling, and algorithmic decision-making for dynamic, resource-constrained systems. Specifically, I formulate and analyse sequential decision-making problems using Markov decision processes (MDPs), partially observable MDPs (POMDPs), and restless multi-armed bandits, studying structural properties such as threshold policies and indexability. My current work explores applications in healthcare resource allocation, wireless networks, edge computing, and GNSS security.
 
 Feel free to reach out if you would like to discuss research ideas or potential collaborations!
-Hindustani—and am currently learning Hindustani music under Vid. Abhradita Banerjee. Feel free to reach out if you would like to discuss research ideas or potential collaborations!
+
