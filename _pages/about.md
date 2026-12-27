@@ -6,7 +6,7 @@ subtitle: Postdoctoral Researcher, IIT Madras
 
 profile:
   align: right
-  image: prof_pic2.png
+  image: profile_pic2.png
   image_circular: false
   more_info: >
     <p>Department of Electrical Engineering</p>
