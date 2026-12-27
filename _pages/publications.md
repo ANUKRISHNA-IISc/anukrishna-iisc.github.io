@@ -26,7 +26,7 @@ nav_order: 2
 <h2>Conference Proceedings</h2>
 {% bibliography --query @inproceedings %}
 
-#<h2>Thesis</h2>
-#{% bibliography --query @phdthesis %}
+<h2>Thesis</h2>
+{% bibliography --query @phdthesis %}
 
 </div>
