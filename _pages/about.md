@@ -2,15 +2,13 @@
 layout: about
 title: About
 permalink: /
-subtitle: Postdoctoral Researcher, IIT Madras
+#subtitle: Postdoctoral Researcher, IIT Madras
 
 profile:
   align: right
-  image: profile_pic2.png
+  image: profile_pic1.png
   image_circular: false
-  more_info: >
-    <p>Department of Electrical Engineering</p>
-    <p>IIT Madras, Chennai, India</p>
+ 
 
 selected_papers: false
 social: true
@@ -24,6 +22,7 @@ announcements:
 <style>
   article h2 { text-transform: capitalize; }
 </style>
+Hola!
 
 I am a Postdoctoral Researcher at the Indian Institute of Technology Madras (IIT Madras), working with Prof. Rahul Meshram. I received my Ph.D. from the Indian Institute of Science (IISc), Bangalore in 2025, where I was advised by Prof. Chandramani Singh and worked on delivery strategies for dynamic contents in edge caching systems. Prior to my Ph.D., I completed my M.E. in Telecommunication at IISc Bangalore under Prof. Anurag Kumar, and my B.Tech in Electronics and Communication at Government Engineering College Bartonhill, University of Kerala.
 
