@@ -9,6 +9,12 @@ nav_order: 2
 
 <style>
   .post-header .post-title { display: none; }
+  .publications ol.bibliography li .author em {
+    font-style: normal;
+    font-weight: 700;
+    border-bottom: none;
+    text-decoration: none;
+  }
 </style>
 
 <!-- _pages/publications.md -->
@@ -20,7 +26,7 @@ nav_order: 2
 <h2>Conference Proceedings</h2>
 {% bibliography --query @inproceedings %}
 
-<h2>Thesis</h2>
-{% bibliography --query @phdthesis %}
+#<h2>Thesis</h2>
+#{% bibliography --query @phdthesis %}
 
 </div>
